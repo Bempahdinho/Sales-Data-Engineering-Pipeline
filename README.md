@@ -13,7 +13,7 @@ I used Python to build a data pipeline that extracts data, transforms and valida
 
 4. Reconcile the data by comparing record counts and relevant totals before and after transformation to identify missing or inconsistent records.
 
-5.  Load the data into SQL Server, [Sales_Data_loaded_to_MS_SQL_Sever](https://github.com/Bempahdinho/Sales-Analysis/blob/main/Sales_Data_loaded_to_MS_SQL_Sever.png) and PostgreSQL, the destination databases.
+5.  Load the data into SQL Server, [Sales_Data_loaded_to_MS_SQL_Sever](https://github.com/Bempahdinho/Sales-Analysis/blob/main/Sales_Data_loaded_to_MS_SQL_Sever.png) and PostgreSQL, [Sales_Data_loaded_to_PostgreSQL.png], the destination databases.
 
 6. Verify the load by checking the destination tables and comparing loaded records with the validated data.
 
