@@ -5,7 +5,7 @@ Sales data was extracted and transformed to remove duplicate records and missing
 
 I used Python to build a data pipeline that extracts data, transforms and validates it, reconciles the results, and loads the processed data into SQL Server and PostgreSQL.
 
-1. Extract data from the source system using Python and review its structure and schema.
+1. Extract data [Sale_data.xlsx](https://github.com/Bempahdinho/Sales-Analysis/blob/main/CashApp_Report.csv) from the source system using Python and review its structure and schema.
 
 2. Transform the data by cleaning and standardizing values, correcting data types, handling missing values, and applying the required business rules.
 
